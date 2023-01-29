@@ -47,7 +47,4 @@ Przykładowa konfiguracja i budowa aplikacji ze źródła:
 
 Autorami aplikacji i związanymi z nią materiałami są:
 * Dawid Sekula
-* Kacper Janas
-* Łukasz Kwaśniewski
-* Mikołaj Rosowski
 * Wojtek Pestka
