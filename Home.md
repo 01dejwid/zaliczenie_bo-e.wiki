@@ -1,4 +1,4 @@
-# Projekt zaliczeniowy "Restauracja" - Podstawy programowania
+# Projekt zaliczeniowy "Sklep" - Programowanie Obiektowe
 
 ![Preview](assets/preview.gif)
 
